@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "source_system": "Content Engine",
+  "campaign": {
+    "id": "camp_test_011",
+    "deal_id": "deal_test_011",
+    "company_name": "Project Orion",
+    "sector": "Technology",
+    "sub_sector": "AI Software",
+    "campaign_type": "Teaser Outreach",
+    "transaction_type": "M&A",
+    "deal_stage": "Phase 1",
+    "primary_owner_name": "sandeep",
+    "review_owner_name": "bharath",
+    "sender_name": "ANTREP",
+    "sender_email": "2301050129@kluniversity.in"
+  },
+  "recipients": [
+    {
+      "id": "rec_test_011",
+      "investor_id": "inv_test_011",
+      "investor_name": "Sequoia Capital",
+      "investor_type": "VC",
+      "contact_name": "Jane Doe",
+      "contact_email": "kiranmatta54@gmail.com",
+      "contact_linkedin_url": "https://linkedin.com/in/janedoe",
+      "location": "San Francisco",
+      "priority": "High",
+      "fit_score": 0.95,
+      "fit_reason": "Strong history of investing in AI and software companies.",
+      "owner": "Alice Banker",
+      "tags": [
+        "AI",
+        "Software",
+        "M&A"
+      ]
+    }
+  ],
+  "outreach_messages": [
+    {
+      "id": "msg_test_011",
+      "recipient_id": "rec_test_011",
+      "channel": "email",
+      "message_type": "initial_outreach",
+      "subject": "Investment Opportunity: Project Orion",
+      "body": "Hi Jane, we are representing Project Orion, a fast-growing AI software company exploring a potential M&A transaction. Given Sequoia Capital's interest in AI-led technology businesses, we thought this opportunity may be relevant for your review."
+    }
+  ],
+  "follow_up_sequence": [
+    {
+      "id": "seq_test_011_1",
+      "step_number": 1,
+      "day_offset": 3,
+      "channel": "email",
+      "action_type": "send_message",
+      "template_type": "follow_up_1",
+      "condition": "no_reply",
+      "owner_type": "sender",
+      "requires_manual_approval": true
+    },
+    {
+      "id": "seq_test_011_2",
+      "step_number": 2,
+      "day_offset": 7,
+      "channel": "linkedin",
+      "action_type": "task",
+      "template_type": "linkedin_connection",
+      "condition": "no_reply",
+      "owner_type": "sender",
+      "requires_manual_approval": true
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pydantic-settings
+jinja2
+pytest
+httpx
+resend
+sendgrid
+twilio
+groq
+apscheduler

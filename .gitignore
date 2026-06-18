@@ -1,0 +1,44 @@
+# Virtual environments
+engage/
+.venv/
+venv/
+env/
+
+# Environment variables — NEVER commit this, it contains API keys and passwords
+.env
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Test/build cache
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Claude Code internal files
+.claude/
+
+# Nested cloned repo (already tracked by its own remote)
+Engagement-Engine/
+
+# OS files
+.DS_Store
+Thumbs.db
